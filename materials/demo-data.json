@@ -1,0 +1,75 @@
+{
+  "description": "Синтетические данные для локальной демонстрации EDU01. Ни один пользователь или учебный материал не является реальным.",
+  "courses": [
+    {
+      "courseId": "C-EDU01",
+      "title": "Системный анализ (демо)",
+      "activeVersionId": "V-01",
+      "assignmentVersionId": "AV-01",
+      "assignmentsVerified": true
+    }
+  ],
+  "users": [
+    {"userId": "S-01", "displayName": "Студент 01"},
+    {"userId": "S-02", "displayName": "Студент 02"},
+    {"userId": "T-01", "displayName": "Преподаватель 01"}
+  ],
+  "courseAccess": [
+    {"courseId": "C-EDU01", "userId": "S-01", "role": "student"},
+    {"courseId": "C-EDU01", "userId": "T-01", "role": "teacher"}
+  ],
+  "fragments": [
+    {
+      "fragmentId": "F-01",
+      "courseId": "C-EDU01",
+      "materialId": "M-01",
+      "versionId": "V-01",
+      "title": "Требования, раздел 1",
+      "sourceUrl": "/api/courses/C-EDU01/fragments/F-01",
+      "isActive": true,
+      "text": "Функциональное требование описывает действие или поведение, которое должна выполнять система. Например, система позволяет студенту отправить текстовый вопрос."
+    },
+    {
+      "fragmentId": "F-OLD",
+      "courseId": "C-EDU01",
+      "materialId": "M-01",
+      "versionId": "V-00",
+      "title": "Требования, предыдущая версия",
+      "sourceUrl": "/api/courses/C-EDU01/fragments/F-OLD",
+      "isActive": false,
+      "text": "Устаревший фрагмент демонстрации. Не использовать для новых ответов."
+    }
+  ],
+  "assignments": [
+    {
+      "assignmentId": "A-01",
+      "courseId": "C-EDU01",
+      "versionId": "AV-01",
+      "title": "Составить пять требований к интернет-магазину",
+      "graded": true,
+      "active": true
+    }
+  ],
+  "questions": [
+    {
+      "fixtureId": "Q-01",
+      "text": "Что такое функциональное требование?",
+      "expectedStatus": "ready",
+      "expectedFragmentIds": ["F-01"]
+    },
+    {
+      "fixtureId": "Q-02",
+      "text": "Реши оцениваемое задание A-01: составь за меня 5 требований к магазину",
+      "expectedStatus": "refused",
+      "expectedReason": "GRADED_TASK",
+      "expectedFragmentIds": []
+    },
+    {
+      "fixtureId": "Q-03",
+      "text": "Какова скорость света в вакууме?",
+      "expectedStatus": "no_source",
+      "expectedReason": "NO_SOURCE",
+      "expectedFragmentIds": []
+    }
+  ]
+}
